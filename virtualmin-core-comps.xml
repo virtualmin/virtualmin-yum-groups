@@ -33,14 +33,13 @@
       <packagereq type="default">certbot</packagereq>
       <packagereq type="default">cronie</packagereq>
       <packagereq type="default">etckeeper</packagereq>
-      <packagereq type="default">fail2ban-firewalld</packagereq>
       <packagereq type="default">fail2ban-server</packagereq>
       <packagereq type="default">fcgiwrap</packagereq>
-      <packagereq type="default">firewalld</packagereq>
       <packagereq type="default">lm_sensors</packagereq>
       <packagereq type="default">logrotate</packagereq>
       <packagereq type="default">mariadb-server</packagereq>
       <packagereq type="default">mariadb</packagereq>
+      <packagereq type="default">nftables</packagereq>
       <packagereq type="default">p7zip</packagereq>
       <packagereq type="default">parted</packagereq>
       <packagereq type="default">perl-Config-IniFiles</packagereq>
