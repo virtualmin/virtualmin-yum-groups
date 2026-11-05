@@ -26,7 +26,6 @@
       <packagereq type="mandatory">webmin</packagereq>
       <!-- Default packages -->
       <packagereq type="default">awscli</packagereq>
-      <packagereq type="default">awstats</packagereq>
       <packagereq type="default">bind-utils</packagereq>
       <packagereq type="default">bzip2</packagereq>
       <packagereq type="default">ca-certificates</packagereq>
@@ -35,6 +34,7 @@
       <packagereq type="default">etckeeper</packagereq>
       <packagereq type="default">fail2ban-server</packagereq>
       <packagereq type="default">fcgiwrap</packagereq>
+      <packagereq type="default">goaccess</packagereq>
       <packagereq type="default">lm_sensors</packagereq>
       <packagereq type="default">logrotate</packagereq>
       <packagereq type="default">mariadb-server</packagereq>
@@ -66,7 +66,7 @@
       <packagereq type="default">shared-mime-info</packagereq>
       <packagereq type="default">tar</packagereq>
       <packagereq type="default">unzip</packagereq>
-      <packagereq type="default">webmin-virtualmin-awstats</packagereq>
+      <packagereq type="default">webmin-virtualmin-goaccess</packagereq>
       <packagereq type="default">webmin-virtualmin-htpasswd</packagereq>
       <packagereq type="default">whois</packagereq>
       <packagereq type="default">xz</packagereq>
