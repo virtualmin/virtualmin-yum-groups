@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ !contains(github.event.head_commit.message, '[no-build]') }}
     env:
-      TZ: CET
+      TZ: Europe/Belgrade
     steps:
       - uses: actions/checkout@v4
       
@@ -32,9 +32,6 @@ jobs:
 
       - name: Fetch dependencies
         run: curl -O ${{ env.BUILD_BOOTSTRAP }}
-
-      - name: Set timezone
-        run: sudo timedatectl set-timezone ${{ env.TZ }}
 
       - name: Build packages
         env:
